@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Date Invite 💘</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- PAGE 1: INVITE -->
+  <div class="page active" id="page-1">
+    <div class="card">
+      <span class="heart">💘</span>
+      <h1 class="main-text">Hi baby, would you go on a date wimme?</h1>
+      <p class="date-text">Sunday, May 3<sup>rd</sup> 2026</p>
+      <p class="reaction" id="reaction"></p>
+      <div class="btn-row" id="btn-row">
+        <button class="btn-yes" id="btn-yes">LESGOOO! 🎉</button>
+        <button class="btn-no-inline" id="btn-no">ga ah mamlas</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 1: bangun -->
+  <div class="page" id="step-1">
+    <div class="step-wrap">
+      <p class="step-label">rundown acara 🗓️</p>
+      <div class="step-card" id="sc-1">
+        <span class="step-icon">☀️</span>
+        <span class="step-text">bangun</span>
+      </div>
+      <button class="btn-abistu" onclick="goStep(2, this)">abistu →</button>
+    </div>
+  </div>
+
+  <!-- STEP 2: siap-siap -->
+  <div class="page" id="step-2">
+    <div class="step-wrap">
+      <p class="step-label">rundown acara 🗓️</p>
+      <div class="step-card" id="sc-2">
+        <span class="step-icon">🚿</span>
+        <span class="step-text">siap-siap</span>
+      </div>
+      <button class="btn-abistu" onclick="goStep(3, this)">abistu →</button>
+    </div>
+  </div>
+
+  <!-- STEP 3: stasiun kranji -->
+  <div class="page" id="step-3">
+    <div class="step-wrap">
+      <p class="step-label">rundown acara 🗓️</p>
+      <div class="step-card" id="sc-3">
+        <span class="step-icon">🚂</span>
+        <span class="step-text">stasiun kranji</span>
+      </div>
+      <button class="btn-abistu" onclick="goStep(4, this)">abistu →</button>
+    </div>
+  </div>
+
+  <!-- STEP 4: game on -->
+  <div class="page" id="step-4">
+    <div class="step-wrap">
+      <p class="step-label">rundown acara 🗓️</p>
+      <div class="step-card" id="sc-4">
+        <span class="step-icon">🎮</span>
+        <span class="step-text">game on</span>
+      </div>
+      <button class="btn-abistu" onclick="goStep(5, this)">abistu →</button>
+    </div>
+  </div>
+
+  <!-- STEP 5: cafe tutur -->
+  <div class="page" id="step-5">
+    <div class="step-wrap">
+      <p class="step-label">rundown acara 🗓️</p>
+      <div class="step-card" id="sc-5">
+        <span class="step-icon">☕</span>
+        <span class="step-text">cafe tutur</span>
+      </div>
+      <button class="btn-abistu" onclick="goStep(6, this)">abistu →</button>
+    </div>
+  </div>
+
+  <!-- STEP 6: pulang (last) -->
+  <div class="page" id="step-6">
+    <div class="step-wrap">
+      <p class="step-label">rundown acara 🗓️</p>
+      <div class="step-card" id="sc-6">
+        <span class="step-icon">🌙</span>
+        <span class="step-text">pulang</span>
+      </div>
+      <button class="btn-full-rundown" onclick="goFullRundown(this)">📋 liat rundown secara full</button>
+    </div>
+  </div>
+
+  <!-- PAGE: FULL ITINERARY -->
+  <div class="page" id="page-itinerary">
+    <div class="itinerary-wrap">
+
+      <div class="itin-header">
+        <span class="itin-emoji">🗓️</span>
+        <h2 class="itin-title">our date plan!</h2>
+        <p class="itin-sub">Sunday, May 3<sup>rd</sup> 2026</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-card" onclick="spawnHearts(this)">
+            <span class="tl-icon">☀️</span>
+            <span class="tl-text">bangun</span>
+          </div>
+          <div class="tl-arrow">↓</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card" onclick="spawnHearts(this)">
+            <span class="tl-icon">🚿</span>
+            <span class="tl-text">siap-siap</span>
+          </div>
+          <div class="tl-arrow">↓</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card" onclick="spawnHearts(this)">
+            <span class="tl-icon">🚂</span>
+            <span class="tl-text">stasiun kranji</span>
+          </div>
+          <div class="tl-arrow">↓</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card" onclick="spawnHearts(this)">
+            <span class="tl-icon">🎮</span>
+            <span class="tl-text">game on</span>
+          </div>
+          <div class="tl-arrow">↓</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card" onclick="spawnHearts(this)">
+            <span class="tl-icon">☕</span>
+            <span class="tl-text">cafe tutur</span>
+          </div>
+          <div class="tl-arrow">↓</div>
+        </div>
+        <div class="tl-item tl-last">
+          <div class="tl-card" onclick="spawnHearts(this)">
+            <span class="tl-icon">🌙</span>
+            <span class="tl-text">pulang</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">⚠️ jangan jadi gembel pls mandi</p>
+
+      <div class="cta-row">
+        <button class="btn-naughty" onclick="kurangAjar(this)">
+          😤 kurang ajar
+        </button>
+        <button class="btn-cta" onclick="goFinal(this)">
+          💌 oki cayanggg
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PAGE FINAL -->
+  <div class="page" id="page-final">
+    <div class="final-wrap">
+      <div class="final-card">
+        <div class="final-big-emoji">🥰</div>
+        <h2 class="final-title">yeay love u bebe</h2>
+        <p class="final-muah">muah muah muah</p>
+        <p class="final-see">see u! 💘</p>
+        <div class="final-balloons">🎈🎈🎈</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="hearts-container"></div>
+  <div id="gif-container"></div>
+  <script src="main.js"></script>
+</body>
+</html>
